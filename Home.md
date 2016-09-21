@@ -1,9 +1,7 @@
-### LindenData 0.0.1
+### LindenDataVisualizer 0.0.1
 
-LindenData visualisiert Daten, die in einem Google Doc (Spreadsheet) vorliegen. 
+LindenData grabs data of a Google Doc Spreadsheet and visualizes them in VR.
 
-Aktuell wird folgendes Format verwendet:
+Every cell in the spreadsheet denotes the position in the VR space (like on a chess board). Sheet 1 is "unglanced", sheet 2 is "glanced". Please use the following format: VALUE:DESCRIPTION TEXT:OBJECTTYPE. Example: 1500:Pineapples sold 2015:fiona1
 
-ZEILE 1 (muss nicht ausgewertet werden, nur Erklärung für Benutzer!): name | namevalue1 | namevalue2 | value1 | value2
-
-Google spreadsheet: (https://docs.google.com/spreadsheets/d/1xMjMsQ_nLzSHMhL63wz6Rt19rr9HHHqgqHjCztHptYs/)
+Google Spreadsheer URL: https://docs.google.com/spreadsheets/d/1xMjMsQ_nLzSHMhL63wz6Rt19rr9HHHqgqHjCztHptYs/edit#gid=0
