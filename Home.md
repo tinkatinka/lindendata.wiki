@@ -30,7 +30,11 @@ The data from the Google Docs spreadsheet is parsed via node.js (https://nodejs.
 **Credits**
 
 Alexander Matschke, @alexmatschke
+
 Fiona Valentine Thomann, http://fionavalentinethomann.com
+
 Florian Gmeiner, https://tinkatinka.com
+
 Jan-Keno Janssen, @elektroelvis
+
 Ronny Esterluss, vragments.com
