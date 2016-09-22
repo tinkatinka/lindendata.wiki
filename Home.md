@@ -2,11 +2,39 @@
 
 ### LindenData grabs data from a Google Doc Spreadsheet and visualizes it in Virtual Reality.
 
-Every cell in the spreadsheet denotes the position in the VR space (like on a chess board). Sheet 1 is "unglanced", sheet 2 is "glanced". Please use the following format: VALUE:DESCRIPTION TEXT:OBJECTTYPE. (Example: _1500:Pineapples sold 2015:fiona1_)
+No coding skills needed: Just put your numbers in a spreadsheet and you're all set. 
+
+Some examples: 
+-	You can visualize the sales of pineapples in 2015 with a stack of pineapples 
+-	You can visualize election results with solid blocks (bar graphs) in different colors. When users glance at one bar graph, it changes to a different one (for example: SPD @ Kommunalwahl 2016 vs. 2012
+-	You can create beautiful VR worlds just by typing numbers in a spreadsheet
+
+**How to use LindenDataVisualizer**
+ 
+Every cell in the spreadsheet denotes the position in the VR space (like on a chess board). Sheet 1 is "unglanced", sheet 2 is "glanced". Please use the following format: VALUE:DESCRIPTION TEXT:OBJECTTYPE. (Example: 1500:Pineapples sold 2015:fiona1)
+Possible object types: 
+-	box
+-	pineapple
+-	!!!
+-	!!!
 
 **Google Spreadsheet URL:** https://docs.google.com/spreadsheets/d/1xMjMsQ_nLzSHMhL63wz6Rt19rr9HHHqgqHjCztHptYs/edit#gid=0
 
 **LindenDataVisualizer URL:**
 http://lindendata.tinkatinka.com
 
-LindenDataVisualizer uses WebVR via A-Frame (https://aframe.io), so it should run on mobile devices with Cardboard viewers and with PC headsets like Oculus Rift and HTC Vive. 
+LindenDataVisualizer uses WebVR via A-Frame (https://aframe.io), so it should run on mobile devices with Cardboard viewers and with PC headsets like Oculus Rift and HTC Vive.
+
+The data from the Google Docs spreadsheet is parsed via node.js (https://nodejs.org).
+
+**Credits**
+Alexander Matschke, @alexmatschke
+Fiona Valentine Thomann, http://fionavalentinethomann.com
+Florian Gmeiner, https://tinkatinka.com
+Jan-Keno Janssen, @elektroelvis
+Ronny Esterluss, vragments.com
+
+
+
+
+
