@@ -6,6 +6,7 @@ Every cell in the spreadsheet denotes the position in the VR space (like on a ch
 
 **Google Spreadsheet URL:** https://docs.google.com/spreadsheets/d/1xMjMsQ_nLzSHMhL63wz6Rt19rr9HHHqgqHjCztHptYs/edit#gid=0
 
-**LindenDataVisualizer URL:** ???
+**LindenDataVisualizer URL:**
+http://lindendata.tinkatinka.com
 
 LindenDataVisualizer uses WebVR via A-Frame (https://aframe.io), so it should run on mobile devices with Cardboard viewers and with PC headsets like Oculus Rift and HTC Vive. 
